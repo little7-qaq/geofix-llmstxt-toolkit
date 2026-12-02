@@ -34,3 +34,13 @@ node geofix-check.mjs https://example.com
 ## License
 
 MIT
+
+
+---
+
+## Live Tools & Cloud Actors (GeoFix Labs)
+
+- **Apify Store (Cloud & MCP) — E-Commerce GEO & EU EAA Auto-Fix**: https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp
+- **Apify Store (Cloud & MCP) — Apple App Store Reviews & Pain-Point Analyzer**: https://apify.com/geofix-labs/app-store-reviews-pain-analyzer
+- **Apify Store (Cloud & MCP) — Shopify Store Intelligence & Pricing Scraper**: https://apify.com/geofix-labs/shopify-store-intelligence-scraper
+- **Desktop Offline Edition (中文零基础双击版 + Shopify/WP 教程)**: https://mbd.pub/o/bread/YZaWm5hpaA==
