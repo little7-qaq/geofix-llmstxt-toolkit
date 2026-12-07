@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoFix 2026 — AI Search (GEO) /llms.txt &amp; EU EAA Auto-Fix Toolkit</title>
+  <meta name="description" content="Zero-dependency CLI & Apify MCP Actor for 2026 Generative Engine Optimization (GEO): audit AI search bots, /llms.txt, Schema.org JSON-LD, and EU EAA accessibility." />
+  <style>
+    :root { --bg:#0b1020; --card:#131b31; --border:#24304f; --text:#e8eefc; --muted:#97a6c8; --accent:#4f8cff; --ok:#22c55e; --warn:#f59e0b; --bad:#ef4444; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:48px 20px 80px; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(79,140,255,.15); color:#8ab4ff; font-size:13px; font-weight:600; border:1px solid rgba(79,140,255,.35); margin-bottom:16px; }
+    h1 { font-size:clamp(28px,4vw,44px); line-height:1.15; margin-bottom:16px; letter-spacing:-.02em; }
+    .sub { color:var(--muted); font-size:17px; max-width:760px; margin-bottom:28px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:40px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border-radius:10px; font-weight:600; text-decoration:none; font-size:15px; transition:.15s; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    .btn-primary:hover { background:#3b79f0; }
+    .btn-cn { background:#10b981; color:#042419; }
+    .btn-cn:hover { background:#059669; color:#fff; }
+    .btn-ghost { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .btn-ghost:hover { border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:36px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { font-size:17px; margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:14px; }
+    .section-title { font-size:22px; margin:36px 0 16px; }
+    .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:12px 16px; border-bottom:1px solid var(--border); }
+    th { color:var(--muted); font-weight:600; background:rgba(255,255,255,.02); }
+    tr:last-child td { border-bottom:none; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:12px; font-weight:700; }
+    .p-ok { background:rgba(34,197,94,.16); color:#4ade80; }
+    .p-bad { background:rgba(239,68,68,.16); color:#f87171; }
+    .p-warn { background:rgba(245,158,11,.16); color:#fbbf24; }
+    pre { background:#070b15; border:1px solid var(--border); border-radius:12px; padding:18px; overflow-x:auto; color:#c8d8ff; font-size:13px; margin:12px 0; }
+    .cn-box { margin-top:40px; background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(79,140,255,.10)); border:1px solid rgba(16,185,129,.35); border-radius:16px; padding:26px; }
+    .cn-box h2 { font-size:20px; margin-bottom:10px; }
+    .cn-box p { color:var(--muted); font-size:14px; margin-bottom:16px; }
+    footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    footer a { color:#8ab4ff; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">GeoFix Labs · 2026 GEO &amp; EU EAA Open Toolkit</span>
+    <h1>Make Your Storefront &amp; SaaS Visible to ChatGPT, Perplexity &amp; Claude Search</h1>
+    <p class="sub">
+      Audit 14 AI search crawlers (<code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>Claude-SearchBot</code>), validate <code>/llms.txt</code>, check <code>Schema.org</code> citability, and generate ready-to-deploy EU EAA accessibility patches in 2 seconds.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp" target="_blank" rel="noopener">Run Free on Apify Store / MCP &rarr;</a>
+      <a class="btn btn-cn" href="https://mbd.pub/o/bread/YZaWm5hpaA==" target="_blank" rel="noopener">中文离线双击自检包 (¥39.9 自动发货)</a>
+      <a class="btn btn-ghost" href="https://github.com/little7-qaq/geofix-llmstxt-toolkit" target="_blank" rel="noopener">GitHub CLI Source</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. AI Crawler Matrix (14 Bots)</h3>
+        <p>Detects silent Cloudflare/robots.txt blocks killing free referrals from ChatGPT Search, Perplexity, and Claude.</p>
+      </div>
+      <div class="card">
+        <h3>2. /llms.txt Auto-Generator</h3>
+        <p>Checks HTTP 200, H1 title, blockquote summary, and generates a clean machine-readable <code>llms.txt</code>.</p>
+      </div>
+      <div class="card">
+        <h3>3. Schema.org Entity Signals</h3>
+        <p>Audits <code>Organization</code> <code>sameAs</code> anchors, <code>FAQPage</code> Q&amp;A blocks, and SSR word visibility.</p>
+      </div>
+      <div class="card">
+        <h3>4. EU EAA Accessibility Patch</h3>
+        <p>Flags missing image <code>alt</code>, form labels, and heading hierarchy risks with copy-paste Liquid/HTML fixes.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Real Live Audit Sample Output</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Check Dimension</th>
+            <th>Typical Unoptimized Site (Score 66/100 · Grade C)</th>
+            <th>GeoFix Auto-Fix Artifact</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AI Search Crawler Governance</strong></td>
+            <td><code>OAI-SearchBot</code> / <code>PerplexityBot</code> / <code>Claude-SearchBot</code> verified</td>
+            <td><code>robots-ai-patch.txt</code></td>
+            <td><span class="pill p-ok">25 / 25 PASS</span></td>
+          </tr>
+          <tr>
+            <td><strong>/llms.txt Standard Index</strong></td>
+            <td>Missing <code>/llms.txt</code> at domain root (HTTP 404)</td>
+            <td>Auto-generated <code>llms.txt</code></td>
+            <td><span class="pill p-bad">0 / 25 CRITICAL</span></td>
+          </tr>
+          <tr>
+            <td><strong>Schema.org Citability</strong></td>
+            <td><code>Organization</code> lacks <code>sameAs</code>; missing <code>FAQPage</code> JSON-LD</td>
+            <td><code>schema-geo-patch.html</code></td>
+            <td><span class="pill p-warn">16 / 25 MAJOR</span></td>
+          </tr>
+          <tr>
+            <td><strong>EU EAA Accessibility</strong></td>
+            <td>WCAG/EAA alt-text, aria-label &amp; semantic landmark audit</td>
+            <td><code>accessibility-patch.html</code></td>
+            <td><span class="pill p-ok">25 / 25 PASS</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">Run Locally in 1 Command (Zero Dependencies)</h2>
+    <pre>git clone https://github.com/little7-qaq/geofix-llmstxt-toolkit.git
+cd geofix-llmstxt-toolkit
+node geofix-check.mjs https://your-store.com</pre>
+
+    <div class="cn-box">
+      <h2>跨境独立站 / 外贸团队中文直达方案</h2>
+      <p>不想折腾命令行或英文后台？我们提供开箱即用的 <strong>GeoFix Studio v1.0 中文离线自检包</strong>（含可视化 HTML 体检报告 + 6 件套一键代码修复包 + Shopify / WordPress 粘贴教程），24 小时自动发货。</p>
+      <div class="cta-row" style="margin-bottom:0;">
+        <a class="btn btn-cn" href="https://mbd.pub/o/bread/YZaWm5hpaA==" target="_blank" rel="noopener">立即获取 GeoFix 中文自检包 (¥39.9)</a>
+        <a class="btn btn-ghost" href="https://mbd.pub/o/author-bW6Smm5qaA==" target="_blank" rel="noopener">查看全部工具与 AI 实战手册</a>
+      </div>
+    </div>
+
+    <footer>
+      <div>Built by <strong>GeoFix Labs</strong> · Listed on TensorBlock &amp; Sagargupta16 MCP Directories</div>
+      <div>
+        <a href="https://little7-qaq.github.io/shopify-store-intelligence-scraper/">Shopify Intelligence</a> ·
+        <a href="https://little7-qaq.github.io/app-store-reviews-pain-analyzer/">App Store Pain Analyzer</a> ·
+        <a href="https://apify.com/geofix-labs">Apify Profile</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

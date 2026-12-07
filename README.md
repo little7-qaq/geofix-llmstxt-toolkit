@@ -1,5 +1,7 @@
 # GeoFix /llms.txt & AI Search Readiness Toolkit
 
+> **Live Showcase & Sample Audit Report**: https://little7-qaq.github.io/geofix-llmstxt-toolkit/ · **Run Free on Apify MCP**: https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp · **中文离线自检包**: https://mbd.pub/o/bread/YZaWm5hpaA==
+
 > Zero-dependency CLI & validator for **2026 Generative Engine Optimization (GEO)** — verifying AI search crawler governance, `/llms.txt` specification compliance, and `Schema.org` structured signals.
 > 零依赖的 **2026 生成式引擎优化（GEO）** 命令行检测工具，用于验证 AI 搜索爬虫权限、`/llms.txt` 规范与 `Schema.org` 结构化数据就绪度。
 
