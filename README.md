@@ -10,7 +10,11 @@
 Requires Node.js 18+ (no `npm install` needed):
 
 ```bash
+# CLI direct check
 node geofix-check.mjs https://example.com
+
+# Local stdio MCP server (Claude Desktop / Cursor / Glama / Smithery)
+node mcp-server.mjs
 ```
 
 ## 2026 GEO Readiness Checks / 核心检测维度

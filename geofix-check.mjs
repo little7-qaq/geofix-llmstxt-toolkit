@@ -71,4 +71,5 @@ console.log(`  - File reachable    : ${llms.ok ? 'PASS' : 'FAIL'}`);
 console.log(`  - H1 title (# ...)  : ${hasH1 ? 'PASS' : 'FAIL'}`);
 console.log(`  - Summary (> ...)   : ${hasBlockquote ? 'PASS' : 'FAIL'}`);
 console.log(`  - Markdown links    : ${linkCount}`);
-console.log(`\nGEO Readiness Score : ${score}/100\n`);
+console.log(`\nGEO Readiness Score : ${score}/100`);
+console.log(`Auto-Fix Pack & Full EU EAA Audit: https://little7-qaq.github.io/geofix-llmstxt-toolkit/ | 中文离线工具箱: https://mbd.pub/o/bread/YZaWm5hpaA==\n`);

@@ -1,0 +1,33 @@
+{
+  "name": "geofix-llmstxt-toolkit",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Zero-dependency CLI & stdio MCP server for 2026 Generative Engine Optimization (GEO): audit AI search crawlers, /llms.txt compliance, and Schema.org structured entity signals.",
+  "main": "mcp-server.mjs",
+  "bin": {
+    "geofix-check": "./geofix-check.mjs",
+    "geofix-mcp": "./mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node mcp-server.mjs",
+    "mcp": "node mcp-server.mjs",
+    "check": "node geofix-check.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "geo",
+    "llms-txt",
+    "seo",
+    "ai-search",
+    "accessibility",
+    "ecommerce"
+  ],
+  "author": "GeoFix Labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/little7-qaq/geofix-llmstxt-toolkit.git"
+  },
+  "homepage": "https://little7-qaq.github.io/geofix-llmstxt-toolkit/"
+}
