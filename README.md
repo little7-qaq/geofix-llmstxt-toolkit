@@ -46,3 +46,4 @@ MIT
 - **Apify Store (Cloud & MCP) — Apple App Store Reviews & Pain-Point Analyzer**: https://apify.com/geofix-labs/app-store-reviews-pain-analyzer
 - **Apify Store (Cloud & MCP) — Shopify Store Intelligence & Pricing Scraper**: https://apify.com/geofix-labs/shopify-store-intelligence-scraper
 - **Desktop Offline Edition (中文零基础双击版 + Shopify/WP 教程)**: https://mbd.pub/o/bread/YZaWm5hpaA==
+- **Claude Code & WorkBuddy 2026 中文实战避坑指南 (CLAUDE.md / MCP / Skill 开源模板)**: https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/ ([GitHub](https://github.com/little7-qaq/claude-code-workbuddy-2026-guide))
