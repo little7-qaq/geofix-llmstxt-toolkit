@@ -1,6 +1,9 @@
 # GeoFix /llms.txt & AI Search Readiness Toolkit
 
-> **Live Showcase & Sample Audit Report**: https://little7-qaq.github.io/geofix-llmstxt-toolkit/ · **Run Free on Apify MCP**: https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp · **中文离线自检包**: https://mbd.pub/o/bread/YZaWm5hpaA==
+[![Glama MCP](https://glama.ai/mcp/servers/little7-qaq/geofix-llmstxt-toolkit/badges/score.svg)](https://glama.ai/mcp/servers/little7-qaq/geofix-llmstxt-toolkit)
+[![Live Showcase](https://img.shields.io/badge/Live_Samples-GitHub_Pages-0ea5e9)](https://little7-qaq.github.io/geofix-llmstxt-toolkit/)
+
+> **Live Showcase & Sample Audit Report**: https://little7-qaq.github.io/geofix-llmstxt-toolkit/ · **Glama MCP Listing**: https://glama.ai/mcp/servers/little7-qaq/geofix-llmstxt-toolkit · **Run Free on Apify MCP**: https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp · **中文离线自检包**: https://mbd.pub/o/bread/YZaWm5hpaA==
 
 > Zero-dependency CLI & validator for **2026 Generative Engine Optimization (GEO)** — verifying AI search crawler governance, `/llms.txt` specification compliance, and `Schema.org` structured signals.
 > 零依赖的 **2026 生成式引擎优化（GEO）** 命令行检测工具，用于验证 AI 搜索爬虫权限、`/llms.txt` 规范与 `Schema.org` 结构化数据就绪度。
@@ -16,6 +19,12 @@ node geofix-check.mjs https://example.com
 # Local stdio MCP server (Claude Desktop / Cursor / Glama / Smithery)
 node mcp-server.mjs
 ```
+
+### Inspect on Glama
+
+Explore our server listing on **[Glama (`glama.ai/mcp/servers/little7-qaq/geofix-llmstxt-toolkit`)](https://glama.ai/mcp/servers/little7-qaq/geofix-llmstxt-toolkit)** before installing to:
+- Browse the server's exposed MCP tools (`check_geo_readiness`) and check its quality & security score.
+- Test the server online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
 
 ## 2026 GEO Readiness Checks / 核心检测维度
 
