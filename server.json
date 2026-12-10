@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.little7-qaq/geofix-llmstxt-toolkit",
+  "title": "GeoFix AI Search (GEO) & /llms.txt Readiness Toolkit (MCP)",
+  "description": "Zero-dependency AI Search (GEO) & /llms.txt compliance MCP server: audit AI crawler rules, Schema.org entities, and generate /llms.txt drafts.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/little7-qaq/geofix-llmstxt-toolkit",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "docker.io/little7qaq/geofix-llmstxt-toolkit:1.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

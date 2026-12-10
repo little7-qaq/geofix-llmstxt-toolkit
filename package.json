@@ -20,7 +20,7 @@
     "llms-txt",
     "seo",
     "ai-search",
-    "accessibility",
+    "schema-org",
     "ecommerce"
   ],
   "author": "GeoFix Labs",
@@ -29,5 +29,8 @@
     "type": "git",
     "url": "https://github.com/little7-qaq/geofix-llmstxt-toolkit.git"
   },
-  "homepage": "https://little7-qaq.github.io/geofix-llmstxt-toolkit/"
+  "homepage": "https://little7-qaq.github.io/geofix-llmstxt-toolkit/",
+  "engines": {
+    "node": ">=20.0.0"
+  }
 }
