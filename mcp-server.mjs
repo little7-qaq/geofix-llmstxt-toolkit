@@ -89,13 +89,22 @@ async function auditSite(rawUrl) {
 const TOOLS = [
   {
     name: 'audit_geo_readiness',
-    description: 'Audit a website or storefront for 2026 AI Search (GEO) readiness: /robots.txt AI crawler rules, /llms.txt spec compliance, and Schema.org JSON-LD entity citability.',
+    title: 'Audit Website AI Search (GEO) & /llms.txt Readiness',
+    description: 'Read-only audit of a public website or storefront for 2026 AI Search (GEO) readiness: /robots.txt AI crawler rules, /llms.txt specification compliance, and Schema.org JSON-LD entity citability.',
     inputSchema: {
       type: 'object',
       properties: {
-        url: { type: 'string', description: 'Target website URL or domain (e.g. https://example.com)' },
+        url: { type: 'string', description: 'Target public website URL or domain (e.g. https://example.com)' },
       },
       required: ['url'],
+      additionalProperties: false,
+    },
+    annotations: {
+      title: 'Audit Website AI Search & /llms.txt Readiness',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
     },
   },
 ];
@@ -131,6 +140,12 @@ rl.on('line', async (line) => {
       send({ jsonrpc: '2.0', id, result: {} });
     } else if (method === 'tools/list') {
       send({ jsonrpc: '2.0', id, result: { tools: TOOLS } });
+    } else if (method === 'resources/list') {
+      send({ jsonrpc: '2.0', id, result: { resources: [] } });
+    } else if (method === 'resources/templates/list') {
+      send({ jsonrpc: '2.0', id, result: { resourceTemplates: [] } });
+    } else if (method === 'prompts/list') {
+      send({ jsonrpc: '2.0', id, result: { prompts: [] } });
     } else if (method === 'tools/call') {
       if (params?.name !== 'audit_geo_readiness') {
         throw new Error(`Unknown tool: ${params?.name}`);
